@@ -470,3 +470,16 @@ dialog::backdrop { background: rgba(8, 12, 30, .55); backdrop-filter: blur(3px);
 .file-row .thumb-sq { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; background: var(--surface-2); border: 1px solid var(--border); }
 .file-actions .btn[disabled] { opacity: .35; }
 ol.file-list { list-style: none; }
+
+/* Tool-page help content (moved out of inline style attributes: the CSP forbids them) */
+.seo-section { max-width: 900px; margin: 40px auto; padding: 24px 20px; line-height: 1.7; }
+.seo-block { margin-bottom: 32px; }
+.seo-section h2 { font-size: 1.75rem; font-weight: 700; margin: 0 0 12px; }
+.seo-lead { color: var(--text-2); font-size: 1.05rem; }
+.seo-panel { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+.seo-panel h3 { font-size: 1.3rem; margin: 0 0 16px; }
+.seo-panel h4 { font-size: 1.1rem; margin: 0 0 6px; }
+.seo-panel p { color: var(--text-2); margin: 0 0 16px; }
+.seo-panel p:last-child { margin-bottom: 0; }
+.seo-steps { padding-left: 20px; margin: 0; }
+.seo-steps li { margin-bottom: 10px; }
