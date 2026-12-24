@@ -581,3 +581,7 @@ ol.file-list { list-style: none; }
 /* ---------- section rhythm ---------- */
 .section-head h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); }
 :root[data-theme="dark"] .hero--home .hero-search .search-input { border-color: rgba(255, 255, 255, .22); }
+
+/* ---------- brand logo: subtle edge so the dark logo tile stays visible on dark surfaces ---------- */
+.brand img { box-shadow: 0 0 0 1px rgba(15, 23, 42, .08); }
+:root[data-theme="dark"] .brand img { box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
