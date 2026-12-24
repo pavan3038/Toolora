@@ -64,25 +64,67 @@
 </header>
 <main id="main">
 
-<section class="hero">
-  <div class="container">
-    <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-shield"></use></svg><span data-i18n="hero.eyebrow">Free · Private · No signup</span></span>
-    <h1><span data-i18n="hero.h1a">Free online tools for</span> <span class="gradient-text" data-i18n="hero.h1b">everyday tasks</span></h1>
-    <p class="tagline" data-i18n="footer.tagline">One Place. All Your Useful Tools.</p>
-    <div class="search hero-search">
+<section class="hero hero--home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-shield"></use></svg><span data-i18n="hero.eyebrow">Free · Private · No signup</span></span>
+      <h1><span data-i18n="hero.h1a">Free online tools for</span> <span class="gradient-text" data-i18n="hero.h1b">everyday tasks</span></h1>
+      <p class="tagline" data-i18n="footer.tagline">One Place. All Your Useful Tools.</p>
+      <div class="search hero-search">
   <div class="search-box">
     <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-search"></use></svg>
     <input class="search-input" id="hero-search" type="search" role="combobox" aria-expanded="false" aria-controls="hero-search-results" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search tools, e.g. “compress”" aria-label="Search tools" data-i18n-attr="placeholder:search.placeholder;aria-label:search.label">
   </div>
   <ul class="search-results" id="hero-search-results" role="listbox" aria-label="Search results" hidden></ul>
 </div>
-    <div class="quick-links"><span data-i18n="hero.try">Try:</span>
-      <a href="/tools/image-compressor/" data-i18n="tool.image-compressor.name">Image Compressor</a><a href="/tools/json-formatter/" data-i18n="tool.json-formatter.name">JSON Formatter &amp; Validator</a><a href="/tools/percentage-calculator/" data-i18n="tool.percentage-calculator.name">Percentage Calculator</a>
+      <div class="quick-chips" role="group" aria-labelledby="chips-label"><span id="chips-label" data-i18n="hero.try">Try:</span>
+        <button type="button" class="qchip" data-q="compress" data-i18n="chip.compress">Compress image</button><button type="button" class="qchip" data-q="resize" data-i18n="chip.resize">Resize image</button><button type="button" class="qchip" data-q="pdf" data-i18n="chip.pdf">JPG to PDF</button><button type="button" class="qchip" data-q="json" data-i18n="chip.json">JSON</button><button type="button" class="qchip" data-q="word" data-i18n="chip.word">Word count</button><button type="button" class="qchip" data-q="percentage" data-i18n="chip.percent">Percentage</button>
+      </div>
+      <div class="trust-row">
+        <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.free">Free forever</span></span>
+        <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.nosignup">No signup</span></span>
+        <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.private">Files stay on your device</span></span>
+      </div>
     </div>
-    <div class="trust-row">
-      <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.free">Free forever</span></span>
-      <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.nosignup">No signup</span></span>
-      <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-check"></use></svg><span data-i18n="trust.private">Files stay on your device</span></span>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 400" width="520" height="400" focusable="false">
+        <defs>
+          <linearGradient id="ha-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0ff"/></linearGradient>
+          <linearGradient id="ha-base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2e6f8"/><stop offset="1" stop-color="#b9c0e6"/></linearGradient>
+          <linearGradient id="ha-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+          <linearGradient id="ha-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#c026d3"/></linearGradient>
+          <linearGradient id="ha-teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+          <linearGradient id="ha-rose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e11d48"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+          <linearGradient id="ha-green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+        </defs>
+        <ellipse cx="260" cy="368" rx="210" ry="16" fill="#0b1020" opacity=".28"/>
+        <path d="M70 332h380l22 28a8 8 0 0 1-7 12H55a8 8 0 0 1-7-12z" fill="url(#ha-base)"/>
+        <rect x="230" y="338" width="60" height="6" rx="3" fill="#9aa3d4"/>
+        <rect x="92" y="52" width="336" height="282" rx="18" fill="#1b2147"/>
+        <rect x="104" y="64" width="312" height="258" rx="10" fill="url(#ha-screen)"/>
+        <circle cx="260" cy="58" r="2.5" fill="#4b5486"/>
+        <rect x="124" y="84" width="272" height="34" rx="12" fill="#fff" stroke="#c9cff0"/>
+        <circle cx="145" cy="101" r="7" fill="none" stroke="#6366f1" stroke-width="2.5"/><path d="m150 106 6 6" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="166" y="96" width="88" height="10" rx="5" fill="#c9cff0"/>
+        <rect x="124" y="134" width="82" height="86" rx="14" fill="url(#ha-blue)"/>
+        <rect x="219" y="134" width="82" height="86" rx="14" fill="url(#ha-violet)"/>
+        <rect x="314" y="134" width="82" height="86" rx="14" fill="url(#ha-teal)"/>
+        <rect x="124" y="232" width="82" height="76" rx="14" fill="url(#ha-rose)"/>
+        <rect x="219" y="232" width="82" height="76" rx="14" fill="url(#ha-green)"/>
+        <rect x="314" y="232" width="82" height="76" rx="14" fill="#e3e7fb"/>
+        <rect x="138" y="196" width="40" height="7" rx="3.5" fill="#fff" opacity=".85"/><rect x="233" y="196" width="40" height="7" rx="3.5" fill="#fff" opacity=".85"/><rect x="328" y="196" width="40" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+        <rect x="138" y="288" width="40" height="7" rx="3.5" fill="#fff" opacity=".85"/><rect x="233" y="288" width="40" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+        <!-- tile glyphs: image, braces, percent, document, T -->
+        <rect x="147" y="152" width="36" height="28" rx="5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="157" cy="161" r="3.5" fill="#fff"/><path d="m151 176 10-9 8 6 6-5 8 8" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M252 152c-7 0-8 3-8 8v4c0 3-2 5-5 6 3 1 5 3 5 6v4c0 5 1 8 8 8M278 152c7 0 8 3 8 8v4c0 3 2 5 5 6-3 1-5 3-5 6v4c0 5-1 8-8 8" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="338" cy="158" r="6" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="372" cy="182" r="6" fill="none" stroke="#fff" stroke-width="3.5"/><path d="m374 154-38 34" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M148 252h26l10 10v28h-36z" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/><path d="M174 252v10h10M154 276h24M154 284h16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M244 258h34M261 258v34" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        <!-- floating badges -->
+        <g class="ha-float"><rect x="408" y="40" width="92" height="40" rx="20" fill="#fff"/><circle cx="430" cy="60" r="11" fill="#16a34a"/><path d="m425 60 4 4 7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="448" y="55" width="40" height="10" rx="5" fill="#c9cff0"/></g>
+        <g class="ha-float ha-float--b"><rect x="22" y="196" width="104" height="44" rx="22" fill="#fff"/><rect x="36" y="208" width="20" height="20" rx="6" fill="url(#ha-rose)"/><rect x="64" y="212" width="48" height="12" rx="6" fill="#c9cff0"/></g>
+        <g class="ha-float ha-float--c"><path d="M446 244l8 17 18 2-13 12 3 18-16-9-16 9 3-18-13-12 18-2z" fill="#fde68a"/></g>
+      </svg>
     </div>
   </div>
 </section>
@@ -98,6 +140,19 @@
   <div class="container">
     <div class="section-head"><h2 data-i18n="home.recent">Recently used</h2><button class="btn btn-sm btn-ghost" type="button" id="clear-recent"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-trash"></use></svg><span data-i18n="home.clearRecent">Clear history</span></button></div>
     <div class="grid" id="recent-grid"></div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head"><div><h2 data-i18n="home.categories">Browse by category</h2><p data-i18n="home.categoriesSub">Pick a category to see every tool in it.</p></div></div>
+    <div class="cat-tiles">
+      <a class="cat-tile cat-image" href="/categories/image-tools/"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-image"></use></svg></span><h3 data-i18n="cat.image.name">Image Tools</h3><p data-i18n="cat.image.blurb">Compress, resize and convert images without uploading them anywhere.</p><span class="tile-go"><span data-i18n="cat.viewAll">View all</span> <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-arrow"></use></svg></span></a>
+      <a class="cat-tile cat-pdf" href="/categories/pdf-tools/"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-file"></use></svg></span><h3 data-i18n="cat.pdf.name">PDF Tools</h3><p data-i18n="cat.pdf.blurb">Create and edit PDFs privately in your browser.</p><span class="tile-go"><span data-i18n="cat.viewAll">View all</span> <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-arrow"></use></svg></span></a>
+      <a class="cat-tile cat-calculators" href="/categories/calculators/"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-calculator"></use></svg></span><h3 data-i18n="cat.calculators.name">Calculators</h3><p data-i18n="cat.calculators.blurb">Quick, accurate calculators for everyday maths and money questions.</p><span class="tile-go"><span data-i18n="cat.viewAll">View all</span> <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-arrow"></use></svg></span></a>
+      <a class="cat-tile cat-developer" href="/categories/developer-tools/"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-braces"></use></svg></span><h3 data-i18n="cat.developer.name">Developer Tools</h3><p data-i18n="cat.developer.blurb">Format, validate and convert data — locally, without sending it anywhere.</p><span class="tile-go"><span data-i18n="cat.viewAll">View all</span> <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-arrow"></use></svg></span></a>
+      <a class="cat-tile cat-text" href="/categories/text-tools/"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-type"></use></svg></span><h3 data-i18n="cat.text.name">Text Tools</h3><p data-i18n="cat.text.blurb">Count, clean and transform text instantly.</p><span class="tile-go"><span data-i18n="cat.viewAll">View all</span> <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-arrow"></use></svg></span></a>
+    </div>
   </div>
 </section>
 
@@ -134,9 +189,9 @@
   </div>
 </section>
 
-<section class="section section--soft" id="categories">
+<section class="section section--soft" id="all-tools">
   <div class="container">
-    <div class="section-head"><div><h2 data-i18n="home.categories">Browse by category</h2><p data-i18n="home.categoriesSub">Pick a category to see every tool in it.</p></div></div>
+    <div class="section-head"><div><h2 data-i18n="home.allTools">All tools</h2><p data-i18n="home.allToolsSub">Every tool, grouped by category. Filter to focus on one.</p></div></div>
     <div class="chips mb-lg" role="group" aria-label="Filter by category"><button class="chip" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button><button class="chip" type="button" data-filter="image" aria-pressed="false" data-i18n="cat.image.name">Image Tools</button><button class="chip" type="button" data-filter="pdf" aria-pressed="false" data-i18n="cat.pdf.name">PDF Tools</button><button class="chip" type="button" data-filter="calculators" aria-pressed="false" data-i18n="cat.calculators.name">Calculators</button><button class="chip" type="button" data-filter="developer" aria-pressed="false" data-i18n="cat.developer.name">Developer Tools</button><button class="chip" type="button" data-filter="text" aria-pressed="false" data-i18n="cat.text.name">Text Tools</button></div>
     <div class="cat-group" data-cat="image"><div class="cat-group-head">
       <span class="icon-chip card-icon cat-image"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#i-image"></use></svg></span>
