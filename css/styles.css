@@ -113,6 +113,8 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 .header-inner { height: var(--header-h); display: flex; align-items: center; gap: 12px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; }
+.brand img { box-shadow: 0 0 0 1px rgba(15, 23, 42, .08); }
+:root[data-theme="dark"] .brand img { box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
 .brand:hover { text-decoration: none; }
 .nav { display: flex; align-items: center; gap: 4px; margin-left: 20px; }
 .nav a { color: var(--text-2); text-decoration: none; font-weight: 600; font-size: .95rem; padding: 8px 12px; border-radius: 10px; }
