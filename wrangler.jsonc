@@ -3,7 +3,8 @@
   "name": "toolora",
   "compatibility_date": "2026-10-01",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "not_found_handling": "404-page"
   },
   // Workers Builds runs `wrangler preview` for every branch other than main and refuses to run
   // without this block. Empty = previews use the same settings as the top level.
