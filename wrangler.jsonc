@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers configuration for the Toolora static site (no build step: the repo root is the site).
+  "name": "toolora",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  },
+  // Workers Builds runs `wrangler preview` for every branch other than main and refuses to run
+  // without this block. Empty = previews use the same settings as the top level.
+  // Production (`wrangler deploy` on main) ignores it.
+  "previews": {}
+}
