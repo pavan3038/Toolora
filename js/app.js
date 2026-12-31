@@ -109,7 +109,7 @@ function renderPersonalSections() {
     const grid = $(gridId);
     if (!section || !grid) return;
     grid.replaceChildren();
-    const master = new Map($$('#categories [data-card]').map((c) => [c.dataset.card, c]));
+    const master = new Map($$('#all-tools [data-card]').map((c) => [c.dataset.card, c]));
     slugs.forEach((slug) => {
       const src = master.get(slug);
       if (src) grid.append(src.cloneNode(true));
@@ -250,6 +250,19 @@ function initSearch(input) {
   list.hidden = true;
 }
 
+/** Quick-search chips on the home page: fill the search box and show the matching tools. */
+function initQuickChips() {
+  const input = $('#hero-search');
+  $$('.qchip[data-q]').forEach((chip) =>
+    chip.addEventListener('click', () => {
+      if (!input) return;
+      input.value = chip.dataset.q;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.focus();
+    })
+  );
+}
+
 function initSearchShortcut() {
   document.addEventListener('keydown', (e) => {
     if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -320,6 +333,7 @@ async function init() {
   initPersonalSections();
   initCategoryFilter();
   $$('.search-input').forEach(initSearch);
+  initQuickChips();
   initSearchShortcut();
   initFeedback();
   recordVisit();
