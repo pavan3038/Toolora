@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – Toolora</title>
-<meta name="description" content="Toolora processes files in your browser and uses Google Analytics to understand website traffic. No account is required.">
+<meta name="description" content="Toolora processes files in your browser. Google Analytics is used only if you accept it, and you can change that any time. No account is required.">
 <link rel="canonical" href="https://toolora.tooloraa.workers.dev/privacy/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Toolora">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy Policy – Toolora">
-<meta property="og:description" content="Toolora processes files in your browser and uses Google Analytics to understand website traffic. No account is required.">
+<meta property="og:description" content="Toolora processes files in your browser. Google Analytics is used only if you accept it, and you can change that any time. No account is required.">
 <meta property="og:url" content="https://toolora.tooloraa.workers.dev/privacy/">
 <meta property="og:image" content="https://toolora.tooloraa.workers.dev/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy – Toolora">
-<meta name="twitter:description" content="Toolora processes files in your browser and uses Google Analytics to understand website traffic. No account is required.">
+<meta name="twitter:description" content="Toolora processes files in your browser. Google Analytics is used only if you accept it, and you can change that any time. No account is required.">
 <meta name="twitter:image" content="https://toolora.tooloraa.workers.dev/assets/og-image.png">
 <script src="/js/theme-init.js"></script>
 <link rel="stylesheet" href="/css/styles.css">
@@ -72,22 +72,23 @@
 <div class="container page">
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/" data-i18n="nav.home">Home</a></li><li aria-current="page">Privacy Policy</li></ol></nav>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 2026-12-04</p>
+  <p class="meta">Last updated: 2026-12-29</p>
   <div class="prose">
-<p>This policy explains how Toolora handles information. You do not need an account to use our tools. Files and text entered into the tools are processed in your browser. We use Google Analytics to understand website traffic and improve our services.</p>
+<p>This policy explains how Toolora handles information. You do not need an account to use our tools. Files and text entered into the tools are processed in your browser. If you accept analytics, we use Google Analytics to understand website traffic and improve our services; if you do not, it is never loaded.</p>
 
 <h2>Your files and text</h2>
 <p>The tools on Toolora — including the Image Compressor, Image Resizer, JSON Formatter, Word Counter and Percentage Calculator — process what you give them inside your own web browser. Images, text, JSON and numbers you enter are <strong>not uploaded to our servers</strong>, are not logged and are not kept after you close or reset the page. Downloaded results are created on your device.</p>
 
 <h2>Information we collect</h2>
-<p>Toolora does not require accounts or ask for your name or email address to use its tools. We use Google Analytics to understand website traffic. Google Analytics may collect information such as pages visited, browser and device details, and approximate location, and may use cookies or similar technologies.</p>
+<p>Toolora does not require accounts or ask for your name or email address to use its tools. Without your consent we collect no analytics data. If you choose “Accept analytics”, Google Analytics may collect information such as pages visited, browser and device details, and approximate location, and sets cookies (such as <code>_ga</code>) on your device.</p>
 
 <h2>What is saved on your device</h2>
 <p>To remember your preferences, Toolora uses your browser’s local storage. This is saved only on your device and is never sent to us. It contains:</p>
 <ul>
   <li>your chosen theme (light or dark) and language;</li>
   <li>the list of tools you marked as favourites;</li>
-  <li>a short list of tools you opened recently (you can clear it on the home page).</li>
+  <li>a short list of tools you opened recently (you can clear it on the home page);</li>
+  <li>your analytics choice (accepted or rejected) and the date you made it.</li>
 </ul>
 <p>You can delete this at any time by clearing your browser’s site data for this website. The site works without it.</p>
 
@@ -97,8 +98,12 @@
 <h2>Feedback and contact</h2>
 <p>The “Send feedback” form does not send anything by itself — it prepares an email in your own email app. If you choose to send it, we receive the message and the email address you sent it from, and we use them only to respond to you.</p>
 
+<h2>Your analytics choice</h2>
+<p>When you first visit, a banner asks whether you accept analytics. Until you accept, nothing is requested from Google and no analytics cookies are set. “Accept analytics” and “Reject” are equally easy to choose. Your choice is remembered on your device for 12 months, after which we ask again.</p>
+<p>You can change your mind at any time with <strong>Cookie settings</strong> in the footer of every page. Choosing “Reject” there stops analytics straight away and removes the Google Analytics cookies from your browser for this site. Data already sent to Google before you withdrew is kept by Google under its own policy.</p>
+
 <h2>Third parties</h2>
-<p>We use Google Analytics to understand how visitors use our website and improve our services. Google Analytics may collect information such as pages visited, browser and device details, and approximate location information. It may use cookies or similar technologies to collect this information. Google processes this data according to its privacy policy.</p>
+<p>If you accept analytics, we use Google Analytics (Google LLC) to understand how visitors use our website and improve our services. Google Analytics may collect information such as pages visited, browser and device details, and approximate location information, and uses cookies to do so. Google processes this data according to its privacy policy. We have switched off Google’s advertising features in the tag (Google signals and ad personalisation).</p>
 
 <h2>Children</h2>
 <p>Toolora does not knowingly collect personal information from anyone, including children. The tools are general-purpose and do not require any personal details.</p>
@@ -134,6 +139,7 @@
           <li><a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a></li>
           <li><a href="/terms/" data-i18n="footer.terms">Terms of Use</a></li>
           <li><button class="link" type="button" data-open-feedback data-email="toolora.team@gmail.com" data-i18n="footer.feedback">Send feedback</button></li>
+          <li><button class="link" type="button" data-consent-settings data-i18n="footer.cookies">Cookie settings</button></li>
         </ul>
       </div>
     </div>

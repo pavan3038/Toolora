@@ -581,3 +581,15 @@ ol.file-list { list-style: none; }
 /* ---------- section rhythm ---------- */
 .section-head h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); }
 :root[data-theme="dark"] .hero--home .hero-search .search-input { border-color: rgba(255, 255, 255, .22); }
+
+/* ---------- analytics consent banner ---------- */
+.consent { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 300; max-width: 760px; margin-inline: auto; max-height: calc(100vh - 32px); overflow: auto; padding: 18px 20px; background: var(--surface); color: var(--text); border: 1px solid var(--border-strong); border-radius: 18px; box-shadow: var(--shadow-lg); }
+.consent h2 { font-size: 1.05rem; margin: 0 0 6px; }
+.consent h2:focus { outline: none; }
+.consent p { margin: 0 0 10px; color: var(--text-2); font-size: .93rem; }
+.consent a { color: var(--primary-text); font-weight: 600; }
+.consent .consent-status { color: var(--text); font-weight: 650; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.consent-actions .btn { flex: 1 1 170px; max-width: 240px; justify-content: center; }
+.consent-actions .btn-ghost { flex: 0 0 auto; }
+@media (max-width: 520px) { .consent { left: 10px; right: 10px; bottom: 10px; padding: 16px; } .consent-actions .btn { flex: 1 1 100%; justify-content: center; } }

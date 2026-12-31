@@ -276,6 +276,79 @@ function initSearchShortcut() {
   });
 }
 
+/* ------------------------------------------------------- analytics consent */
+/**
+ * Banner + footer "Cookie settings". The consent state and the Google Analytics loader live in
+ * js/gtag-init.js (window.toolora.consent); nothing is sent to Google until the visitor accepts.
+ */
+function initConsent() {
+  const api = window.toolora?.consent;
+  if (!api) return;
+  let box = null;
+  let opener = null;
+  let mode = 'first'; // 'first' = no choice yet, 'settings' = reopened from the footer
+
+  const statusText = () => {
+    const c = api.get();
+    if (c === 'granted') return t('consent.status.on', 'Analytics is currently on.');
+    if (c === 'denied') return t('consent.status.off', 'Analytics is currently off.');
+    return '';
+  };
+
+  const hide = () => {
+    box?.remove();
+    box = null;
+    if (mode === 'settings' && opener?.isConnected) opener.focus();
+    opener = null;
+  };
+
+  const choose = (accepted) => {
+    if (accepted) api.grant();
+    else api.deny();
+    toast(accepted ? t('consent.saved.on', 'Analytics turned on.') : t('consent.saved.off', 'Analytics turned off.'), 'info');
+    hide();
+  };
+
+  const render = () => {
+    if (!box) return;
+    const status = mode === 'settings' ? statusText() : '';
+    box.replaceChildren(...[
+      el('h2', { id: 'consent-title', tabindex: '-1' }, t('consent.title', 'Analytics and cookies')),
+      el('p', {}, t('consent.text', 'We would like to use Google Analytics to count visits and see which tools are used. It sets cookies and sends usage data (pages visited, device and approximate location) to Google. It stays off unless you accept. Your files and text are never uploaded, whatever you choose.') + ' ',
+        el('a', { href: '/privacy/' }, t('consent.link', 'Privacy Policy'))),
+      status ? el('p', { class: 'consent-status', role: 'status' }, status) : null,
+      el('div', { class: 'consent-actions' },
+        el('button', { class: 'btn btn-primary', type: 'button', id: 'consent-accept', onclick: () => choose(true) }, t('consent.accept', 'Accept analytics')),
+        el('button', { class: 'btn btn-primary', type: 'button', id: 'consent-reject', onclick: () => choose(false) }, t('consent.reject', 'Reject')),
+        mode === 'settings' ? el('button', { class: 'btn btn-ghost', type: 'button', id: 'consent-close', onclick: hide }, t('consent.close', 'Close')) : null)
+    ].filter(Boolean));
+  };
+
+  const show = (m) => {
+    mode = m;
+    if (!box) {
+      box = el('section', { class: 'consent', id: 'consent', role: 'region', 'aria-labelledby': 'consent-title' });
+      const skip = $('.skip-link');
+      if (skip?.parentNode) skip.after(box); // right after "Skip to content": reachable early by keyboard
+      else document.body.prepend(box);
+    }
+    render();
+    if (m === 'settings') $('#consent-title', box)?.focus();
+  };
+
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-consent-settings]');
+    if (!btn) return;
+    opener = btn;
+    show('settings');
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && box && mode === 'settings') hide();
+  });
+  onLangChange(render);
+  if (api.get() === null) show('first');
+}
+
 /* ---------------------------------------------------------------- feedback */
 function initFeedback() {
   const dialog = $('#feedback-dialog');
@@ -336,6 +409,7 @@ async function init() {
   initQuickChips();
   initSearchShortcut();
   initFeedback();
+  initConsent();
   recordVisit();
   onLangChange(() => refreshFavButtons());
   document.documentElement.classList.add('js-ready');
